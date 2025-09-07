@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>消失的大象</title>
+    <link>{{SITE_URL}}</link>
+    <atom:link href="{{SITE_URL}}/feed.xml" rel="self" type="application/rss+xml" />
+    <language>zh-cn</language>
+    <description>读我喜欢的作品</description>
+    <itunes:author>{{AUTHOR_NAME}}</itunes:author>
+    <itunes:owner>
+      <itunes:name>{{AUTHOR_NAME}}</itunes:name>
+      <itunes:email>{{AUTHOR_EMAIL}}</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Society & Culture">
+      <itunes:category text="Personal Journals" />
+    </itunes:category>
+    <itunes:image href="{{SITE_URL}}/assets/cover.png"/>
+    <itunes:explicit>no</itunes:explicit>
+
+    <item>
+      <title>{{EP1_TITLE}}</title>
+      <description><![CDATA[{{EP1_SUMMARY}}]]></description>
+      <link>{{SITE_URL}}/index.html</link>
+      <guid isPermaLink="false">urn:uuid:{{EP1_GUID}}</guid>
+      <pubDate>{{EP1_PUBDATE}}</pubDate>
+      <enclosure url="{{SITE_URL}}/audio/episode-001.mp3" length="{{EP1_FILESIZE_BYTES}}" type="audio/mpeg"/>
+      <itunes:duration>{{EP1_DURATION}}</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+  </channel>
+</rss>
